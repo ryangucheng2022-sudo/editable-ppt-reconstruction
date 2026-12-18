@@ -1,0 +1,6 @@
+interface:
+  display_name: "照片还原可编辑 PPT"
+  short_description: "从现场PPT照片与录音重建全可编辑、高保真且结构正确的演示文稿"
+  default_prompt: "Use $editable-ppt-reconstruction to reconstruct photographed slides and lecture audio into an editable, high-fidelity PPTX with structured notes."
+policy:
+  allow_implicit_invocation: true
